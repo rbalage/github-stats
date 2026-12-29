@@ -1,0 +1,759 @@
+{
+  "owner": "rbalage",
+  "collected_at": "2026-12-29T13:31:26Z",
+  "traffic_updated_at": "2026-12-29",
+  "repos": {
+    "aurora-platform": {
+      "name": "aurora-platform",
+      "fork": true,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "Shared Aurora Linux first-boot, encryption and installer image integration",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-26T22:22:36Z",
+      "pushed_at": "2026-12-26T22:50:08Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 32,
+        "clones_uniques_14d": 20,
+        "views_total": 0,
+        "clones_total": 32,
+        "referrers": [],
+        "paths": []
+      }
+    },
+    "bloodbank": {
+      "name": "bloodbank",
+      "fork": false,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "https://bloodbank.top",
+      "description": "BloodBank \u2014 the public library of Bloodshot community listings: catalog data, reading guides, preview stills, film sources and the CLI. Live at bloodbank.top",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-27T10:55:35Z",
+      "pushed_at": "2026-12-29T13:12:24Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 15,
+        "views_uniques_14d": 5,
+        "clones_14d": 193,
+        "clones_uniques_14d": 99,
+        "views_total": 15,
+        "clones_total": 193,
+        "referrers": [],
+        "paths": [
+          {
+            "path": "/rbalage/bloodbank",
+            "title": "Overview",
+            "count": 5,
+            "uniques": 4
+          },
+          {
+            "path": "/rbalage/bloodbank/blob/main/.github/ISSUE_TEMPLATE/submit.yml",
+            "title": "/blob/main/.github/ISSUE_TEMPLATE/submit.yml",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/bloodbank/blob/main/assets/bloodbank-dark.svg",
+            "title": "/blob/main/assets/bloodbank-dark.svg",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/bloodbank/blob/main/assets/bloodbank-light.svg",
+            "title": "/blob/main/assets/bloodbank-light.svg",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/bloodbank/blob/main/assets/bloodbank-mark.svg",
+            "title": "/blob/main/assets/bloodbank-mark.svg",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/bloodbank/blob/main/previews/film-celadon.jpg",
+            "title": "/blob/main/previews/film-celadon.jpg",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/bloodbank/blob/main/previews/film-orbital-decay.jpg",
+            "title": "/blob/main/previews/film-orbital-decay.jpg",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/bloodbank/tree/main/.github/ISSUE_TEMPLATE",
+            "title": "/tree/main/.github/ISSUE_TEMPLATE",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/bloodbank/tree/main/assets",
+            "title": "/tree/main/assets",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/bloodbank/tree/main/cli",
+            "title": "/tree/main/cli",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      }
+    },
+    "fedora-aurora": {
+      "name": "fedora-aurora",
+      "fork": true,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "Fedora Aurora Remix: Apple Silicon RPMs, images, and signed update repository",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-26T22:34:08Z",
+      "pushed_at": "2026-12-26T23:05:49Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 78,
+        "clones_uniques_14d": 16,
+        "views_total": 0,
+        "clones_total": 78,
+        "referrers": [],
+        "paths": []
+      }
+    },
+    "homebrew-tap": {
+      "name": "homebrew-tap",
+      "fork": false,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "Homebrew tap for macscope \u2014 rootless btop-style macOS system monitor",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-03T23:33:36Z",
+      "pushed_at": "2026-12-04T17:27:38Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 1,
+        "views_uniques_14d": 1,
+        "clones_14d": 12,
+        "clones_uniques_14d": 10,
+        "views_total": 1,
+        "clones_total": 12,
+        "referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "paths": [
+          {
+            "path": "/rbalage/homebrew-tap",
+            "title": "Overview",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      }
+    },
+    "linux": {
+      "name": "linux",
+      "fork": true,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "Apple Silicon M targeted Linux kernel source tree",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-23T11:02:27Z",
+      "pushed_at": "2026-12-23T11:02:32Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 11,
+        "clones_uniques_14d": 10,
+        "views_total": 0,
+        "clones_total": 11,
+        "referrers": [],
+        "paths": []
+      }
+    },
+    "macscope": {
+      "name": "macscope",
+      "fork": false,
+      "archived": false,
+      "has_pages": true,
+      "homepage": "https://rbalage.github.io/macscope-blood/",
+      "description": "The original Rust version of macscope \u2014 the active project is now written in Blood: rbalage/macscope-blood",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "created_at": "2026-12-02T21:27:56Z",
+      "pushed_at": "2026-12-29T13:25:53Z",
+      "releases": 4,
+      "assets": [
+        {
+          "release": "v0.3.1",
+          "name": "macscope",
+          "size": 3354320,
+          "downloads": 10
+        },
+        {
+          "release": "v0.3.0",
+          "name": "macscope",
+          "size": 3354320,
+          "downloads": 4
+        },
+        {
+          "release": "v0.2.2",
+          "name": "macscope",
+          "size": 3270960,
+          "downloads": 1
+        },
+        {
+          "release": "v0.2.1",
+          "name": "macscope",
+          "size": 3270976,
+          "downloads": 1
+        }
+      ],
+      "downloads_total": 16,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 5,
+        "views_uniques_14d": 4,
+        "clones_14d": 24,
+        "clones_uniques_14d": 21,
+        "views_total": 5,
+        "clones_total": 24,
+        "referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "paths": [
+          {
+            "path": "/rbalage/macscope",
+            "title": "Overview",
+            "count": 3,
+            "uniques": 3
+          },
+          {
+            "path": "/rbalage/macscope/blob/main/docs/assets/dashboard.png",
+            "title": "/blob/main/docs/assets/dashboard.png",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/macscope/issues/1",
+            "title": "/issues/1",
+            "count": 1,
+            "uniques": 1
+          }
+        ]
+      }
+    },
+    "macscope-blood": {
+      "name": "macscope-blood",
+      "fork": false,
+      "archived": false,
+      "has_pages": true,
+      "homepage": "https://rbalage.github.io/macscope-blood/",
+      "description": "macscope rewritten in Blood \u2014 rootless macOS system monitor: 9 tabs, 21 themes. 2.2 MB binary (was 3.4), ~5 MB RSS (was 19), ~1% idle CPU. No sudo.",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-28T08:42:42Z",
+      "pushed_at": "2026-12-29T13:25:52Z",
+      "releases": 3,
+      "assets": [
+        {
+          "release": "v0.4.2",
+          "name": "install.sh",
+          "size": 2443,
+          "downloads": 0
+        },
+        {
+          "release": "v0.4.2",
+          "name": "macscope",
+          "size": 2175909,
+          "downloads": 3
+        },
+        {
+          "release": "v0.4.1",
+          "name": "install.sh",
+          "size": 2443,
+          "downloads": 1
+        },
+        {
+          "release": "v0.4.1",
+          "name": "macscope",
+          "size": 2142725,
+          "downloads": 3
+        },
+        {
+          "release": "v0.4.0",
+          "name": "install.sh",
+          "size": 2443,
+          "downloads": 0
+        },
+        {
+          "release": "v0.4.0",
+          "name": "macscope",
+          "size": 2142725,
+          "downloads": 1
+        }
+      ],
+      "downloads_total": 8,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 4,
+        "views_uniques_14d": 4,
+        "clones_14d": 94,
+        "clones_uniques_14d": 46,
+        "views_total": 4,
+        "clones_total": 94,
+        "referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "paths": [
+          {
+            "path": "/rbalage/macscope-blood",
+            "title": "Overview",
+            "count": 4,
+            "uniques": 4
+          }
+        ]
+      }
+    },
+    "mkb-global": {
+      "name": "mkb-global",
+      "fork": false,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "Mouse + keyboard for any PS5 game via a virtual DualSense \u2014 GTA VI profile included, custom profiles in the dashboard. No game patches, RAM only. GPL-3.0.",
+      "stars": 11,
+      "forks": 1,
+      "open_issues": 7,
+      "created_at": "2026-11-29T03:16:15Z",
+      "pushed_at": "2026-12-29T13:25:55Z",
+      "releases": 3,
+      "assets": [
+        {
+          "release": "v0.3.1",
+          "name": "mkb-probe.elf",
+          "size": 118768,
+          "downloads": 49
+        },
+        {
+          "release": "v0.3.1",
+          "name": "mkb.elf",
+          "size": 397480,
+          "downloads": 107
+        },
+        {
+          "release": "v0.3.1",
+          "name": "SHA256SUMS",
+          "size": 154,
+          "downloads": 19
+        },
+        {
+          "release": "v0.3.0",
+          "name": "mkb-probe.elf",
+          "size": 118768,
+          "downloads": 4
+        },
+        {
+          "release": "v0.3.0",
+          "name": "mkb.elf",
+          "size": 287768,
+          "downloads": 3
+        },
+        {
+          "release": "v0.3.0",
+          "name": "SHA256SUMS",
+          "size": 154,
+          "downloads": 2
+        },
+        {
+          "release": "v0.2.0",
+          "name": "mkb-global-demo-16x9.mp4",
+          "size": 23093428,
+          "downloads": 2
+        },
+        {
+          "release": "v0.2.0",
+          "name": "mkb-global-demo.mp4",
+          "size": 19336925,
+          "downloads": 73
+        },
+        {
+          "release": "v0.2.0",
+          "name": "mkb-probe.elf",
+          "size": 118768,
+          "downloads": 5
+        },
+        {
+          "release": "v0.2.0",
+          "name": "mkb.elf",
+          "size": 204824,
+          "downloads": 5
+        },
+        {
+          "release": "v0.2.0",
+          "name": "SHA256SUMS",
+          "size": 154,
+          "downloads": 1
+        }
+      ],
+      "downloads_total": 270,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 194,
+        "views_uniques_14d": 67,
+        "clones_14d": 38,
+        "clones_uniques_14d": 31,
+        "views_total": 194,
+        "clones_total": 38,
+        "referrers": [
+          {
+            "referrer": "Google",
+            "count": 45,
+            "uniques": 15
+          },
+          {
+            "referrer": "reddit.com",
+            "count": 30,
+            "uniques": 19
+          },
+          {
+            "referrer": "github.com",
+            "count": 9,
+            "uniques": 3
+          },
+          {
+            "referrer": "com.reddit.frontpage",
+            "count": 8,
+            "uniques": 6
+          },
+          {
+            "referrer": "yandex.ru",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "referrer": "search.brave.com",
+            "count": 2,
+            "uniques": 1
+          },
+          {
+            "referrer": "Bing",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "org.telegram.messenger",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "t.co",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "web.telegram.org",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "paths": [
+          {
+            "path": "/rbalage/mkb-global",
+            "title": "Overview",
+            "count": 98,
+            "uniques": 51
+          },
+          {
+            "path": "/rbalage/mkb-global/releases/tag/v0.3.1",
+            "title": "/releases/tag/v0.3.1",
+            "count": 48,
+            "uniques": 29
+          },
+          {
+            "path": "/rbalage/mkb-global/blob/main/docs/FIRST-RUN.md",
+            "title": "/blob/main/docs/FIRST-RUN.md",
+            "count": 9,
+            "uniques": 6
+          },
+          {
+            "path": "/rbalage/mkb-global/issues",
+            "title": "/issues",
+            "count": 7,
+            "uniques": 4
+          },
+          {
+            "path": "/rbalage/mkb-global/releases",
+            "title": "/releases",
+            "count": 6,
+            "uniques": 6
+          },
+          {
+            "path": "/rbalage/mkb-global/tree/main",
+            "title": "/tree/main",
+            "count": 5,
+            "uniques": 4
+          },
+          {
+            "path": "/rbalage/mkb-global/blob/main/docs/GTA6.md",
+            "title": "/blob/main/docs/GTA6.md",
+            "count": 3,
+            "uniques": 3
+          },
+          {
+            "path": "/rbalage/mkb-global/issues/12",
+            "title": "/issues/12",
+            "count": 2,
+            "uniques": 2
+          },
+          {
+            "path": "/rbalage/mkb-global/actions/workflows/build.yml",
+            "title": "/actions/workflows/build.yml",
+            "count": 2,
+            "uniques": 1
+          },
+          {
+            "path": "/rbalage/mkb-global/tree/main/pldmgr",
+            "title": "/tree/main/pldmgr",
+            "count": 2,
+            "uniques": 1
+          }
+        ]
+      }
+    },
+    "omarchy": {
+      "name": "omarchy",
+      "fork": true,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "https://omarchy.org",
+      "description": "Beautiful, Modern & Opinionated Linux",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-23T11:51:39Z",
+      "pushed_at": "2026-12-23T11:51:42Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 11,
+        "clones_uniques_14d": 9,
+        "views_total": 0,
+        "clones_total": 11,
+        "referrers": [],
+        "paths": []
+      }
+    },
+    "omarchy-mac-installer": {
+      "name": "omarchy-mac-installer",
+      "fork": true,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "Apple Silicon macOS installer development: standalone extraction, shared Omarchy integration, and validation.",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-27T08:21:35Z",
+      "pushed_at": "2026-12-27T12:24:28Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 63,
+        "clones_uniques_14d": 33,
+        "views_total": 0,
+        "clones_total": 63,
+        "referrers": [],
+        "paths": []
+      }
+    },
+    "omarchy-mac-pkgs": {
+      "name": "omarchy-mac-pkgs",
+      "fork": true,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-23T11:50:24Z",
+      "pushed_at": "2026-12-24T08:14:39Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 14,
+        "clones_uniques_14d": 13,
+        "views_total": 0,
+        "clones_total": 14,
+        "referrers": [],
+        "paths": []
+      }
+    },
+    "omarchy-pkgs": {
+      "name": "omarchy-pkgs",
+      "fork": true,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-23T12:11:23Z",
+      "pushed_at": "2026-12-23T12:11:26Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 9,
+        "clones_uniques_14d": 8,
+        "views_total": 0,
+        "clones_total": 9,
+        "referrers": [],
+        "paths": []
+      }
+    },
+    "prism": {
+      "name": "prism",
+      "fork": false,
+      "archived": false,
+      "has_pages": true,
+      "homepage": "https://rbalage.github.io/prism/",
+      "description": "Prism \u2014 a Liquid Glass macOS menu-bar system monitor written in Blood and AppKit",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-29T11:49:58Z",
+      "pushed_at": "2026-12-29T13:25:48Z",
+      "releases": 1,
+      "assets": [
+        {
+          "release": "v1.0.0",
+          "name": "Prism-1.0.0.zip",
+          "size": 1337278,
+          "downloads": 0
+        }
+      ],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 0,
+        "clones_uniques_14d": 0,
+        "views_total": 0,
+        "clones_total": 0,
+        "referrers": [],
+        "paths": []
+      }
+    },
+    "speakersafetyd": {
+      "name": "speakersafetyd",
+      "fork": true,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "Rust speaker safety daemon for Asahi Linux",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-23T10:59:47Z",
+      "pushed_at": "2026-12-23T10:59:56Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:31:26Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:31:26Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 8,
+        "clones_uniques_14d": 7,
+        "views_total": 0,
+        "clones_total": 8,
+        "referrers": [],
+        "paths": []
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-29",
+  "collected_at": "2026-12-29T13:31:26Z",
+  "repos": {
+    "aurora-platform": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 32,
+      "clones_uniques_14d": 20,
+      "views_total": 0,
+      "clones_total": 32
+    },
+    "bloodbank": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 15,
+      "views_uniques_14d": 5,
+      "clones_14d": 193,
+      "clones_uniques_14d": 99,
+      "views_total": 15,
+      "clones_total": 193
+    },
+    "fedora-aurora": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 78,
+      "clones_uniques_14d": 16,
+      "views_total": 0,
+      "clones_total": 78
+    },
+    "homebrew-tap": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 1,
+      "views_uniques_14d": 1,
+      "clones_14d": 12,
+      "clones_uniques_14d": 10,
+      "views_total": 1,
+      "clones_total": 12
+    },
+    "linux": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 11,
+      "clones_uniques_14d": 10,
+      "views_total": 0,
+      "clones_total": 11
+    },
+    "macscope": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 16,
+      "views_14d": 5,
+      "views_uniques_14d": 4,
+      "clones_14d": 24,
+      "clones_uniques_14d": 21,
+      "views_total": 5,
+      "clones_total": 24
+    },
+    "macscope-blood": {
+      "stars": 1,
+      "forks": 0,
+      "downloads_total": 8,
+      "views_14d": 4,
+      "views_uniques_14d": 4,
+      "clones_14d": 94,
+      "clones_uniques_14d": 46,
+      "views_total": 4,
+      "clones_total": 94
+    },
+    "mkb-global": {
+      "stars": 11,
+      "forks": 1,
+      "downloads_total": 270,
+      "views_14d": 194,
+      "views_uniques_14d": 67,
+      "clones_14d": 38,
+      "clones_uniques_14d": 31,
+      "views_total": 194,
+      "clones_total": 38
+    },
+    "omarchy": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 11,
+      "clones_uniques_14d": 9,
+      "views_total": 0,
+      "clones_total": 11
+    },
+    "omarchy-mac-installer": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 63,
+      "clones_uniques_14d": 33,
+      "views_total": 0,
+      "clones_total": 63
+    },
+    "omarchy-mac-pkgs": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 14,
+      "clones_uniques_14d": 13,
+      "views_total": 0,
+      "clones_total": 14
+    },
+    "omarchy-pkgs": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 9,
+      "clones_uniques_14d": 8,
+      "views_total": 0,
+      "clones_total": 9
+    },
+    "prism": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 0,
+      "clones_uniques_14d": 0,
+      "views_total": 0,
+      "clones_total": 0
+    },
+    "speakersafetyd": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 8,
+      "clones_uniques_14d": 7,
+      "views_total": 0,
+      "clones_total": 8
+    }
+  }
+}
