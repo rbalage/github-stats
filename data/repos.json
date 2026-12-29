@@ -1,6 +1,6 @@
 {
   "owner": "rbalage",
-  "collected_at": "2026-12-29T13:31:26Z",
+  "collected_at": "2026-12-29T13:32:12Z",
   "traffic_updated_at": "2026-12-29",
   "repos": {
     "aurora-platform": {
@@ -18,9 +18,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 32,
@@ -46,9 +46,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 15,
         "views_uniques_14d": 5,
         "clones_14d": 193,
@@ -135,15 +135,43 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 78,
         "clones_uniques_14d": 16,
         "views_total": 0,
         "clones_total": 78,
+        "referrers": [],
+        "paths": []
+      }
+    },
+    "github-stats": {
+      "name": "github-stats",
+      "fork": false,
+      "archived": false,
+      "has_pages": false,
+      "homepage": "",
+      "description": "Daily usage stats (releases, page traffic, referrers) for rbalage's public GitHub repositories",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-29T13:31:57Z",
+      "pushed_at": "2026-12-29T13:31:59Z",
+      "releases": 0,
+      "assets": [],
+      "downloads_total": 0,
+      "collected_at": "2026-12-29T13:32:12Z",
+      "traffic": {
+        "updated_at": "2026-12-29T13:32:12Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 0,
+        "clones_uniques_14d": 0,
+        "views_total": 0,
+        "clones_total": 0,
         "referrers": [],
         "paths": []
       }
@@ -163,9 +191,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 1,
         "views_uniques_14d": 1,
         "clones_14d": 12,
@@ -204,9 +232,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 11,
@@ -257,9 +285,9 @@
         }
       ],
       "downloads_total": 16,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 5,
         "views_uniques_14d": 4,
         "clones_14d": 24,
@@ -347,9 +375,9 @@
         }
       ],
       "downloads_total": 8,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 4,
         "views_uniques_14d": 4,
         "clones_14d": 94,
@@ -455,9 +483,9 @@
         }
       ],
       "downloads_total": 270,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 194,
         "views_uniques_14d": 67,
         "clones_14d": 38,
@@ -595,9 +623,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 11,
@@ -623,9 +651,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 63,
@@ -651,9 +679,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 14,
@@ -679,9 +707,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 9,
@@ -714,9 +742,9 @@
         }
       ],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 0,
@@ -742,9 +770,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-29T13:31:26Z",
+      "collected_at": "2026-12-29T13:32:12Z",
       "traffic": {
-        "updated_at": "2026-12-29T13:31:26Z",
+        "updated_at": "2026-12-29T13:32:12Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 8,

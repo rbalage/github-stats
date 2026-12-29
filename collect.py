@@ -325,7 +325,7 @@ def render_readme(repos: dict, now: dt.datetime, traffic_note: str) -> str:
         "- **Views / cloners** are the repository page traffic from GitHub's traffic API (rolling 14-day window). They do not include visitors to GitHub Pages sites.",
         "- **Clones** include CI jobs, mirrors and automation, so they are not a count of users.",
         "- Traffic needs a token with `Administration: read` (or `repo`). In GitHub Actions, add a fine-grained PAT as the `STATS_TOKEN` secret to refresh traffic in the cloud; otherwise the last known traffic snapshot is kept and only public data (releases, stars) is refreshed.",
-        "- The collector runs daily: locally via `update.sh` (launchd) and in this repository's `collect-stats` workflow.",
+        "- The collector runs daily on the maintainer's Mac via `update.sh` (launchd). `.github/collect.yml.example` is an optional GitHub Actions workflow: copy it to `.github/workflows/collect.yml` (needs a token with `workflow` scope) and add a `STATS_TOKEN` secret for cloud traffic collection.",
         "",
     ]
     if traffic_note:

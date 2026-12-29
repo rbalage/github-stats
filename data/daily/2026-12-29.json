@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "collected_at": "2026-12-29T13:31:26Z",
+  "collected_at": "2026-12-29T13:32:12Z",
   "repos": {
     "aurora-platform": {
       "stars": 0,
@@ -34,6 +34,17 @@
       "clones_uniques_14d": 16,
       "views_total": 0,
       "clones_total": 78
+    },
+    "github-stats": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 0,
+      "clones_uniques_14d": 0,
+      "views_total": 0,
+      "clones_total": 0
     },
     "homebrew-tap": {
       "stars": 0,

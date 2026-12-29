@@ -1,6 +1,6 @@
 # Public GitHub stats
 
-Usage snapshot for **rbalage**'s public repositories — updated **2026-12-29 13:31 UTC**.
+Usage snapshot for **rbalage**'s public repositories — updated **2026-12-29 13:32 UTC**.
 
 Collected from the GitHub REST API by [`collect.py`](collect.py) and refreshed daily.
 
@@ -13,6 +13,7 @@ Collected from the GitHub REST API by [`collect.py`](collect.py) and refreshed d
 | [macscope-blood](https://github.com/rbalage/macscope-blood) | 1 | 0 | 8 | 4 | 4 | 94 | 46 |
 | [bloodbank](https://github.com/rbalage/bloodbank) | 0 | 0 | — | 15 | 5 | 193 | 99 |
 | [homebrew-tap](https://github.com/rbalage/homebrew-tap) | 0 | 0 | — | 1 | 1 | 12 | 10 |
+| [github-stats](https://github.com/rbalage/github-stats) | 0 | 0 | — | 0 | 0 | 0 | 0 |
 | [prism](https://github.com/rbalage/prism) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | **Total** | **12** | **1** | **294** | **219** | | **361** | |
 
@@ -50,4 +51,4 @@ Collected from the GitHub REST API by [`collect.py`](collect.py) and refreshed d
 - **Views / cloners** are the repository page traffic from GitHub's traffic API (rolling 14-day window). They do not include visitors to GitHub Pages sites.
 - **Clones** include CI jobs, mirrors and automation, so they are not a count of users.
 - Traffic needs a token with `Administration: read` (or `repo`). In GitHub Actions, add a fine-grained PAT as the `STATS_TOKEN` secret to refresh traffic in the cloud; otherwise the last known traffic snapshot is kept and only public data (releases, stars) is refreshed.
-- The collector runs daily: locally via `update.sh` (launchd) and in this repository's `collect-stats` workflow.
+- The collector runs daily on the maintainer's Mac via `update.sh` (launchd). `.github/collect.yml.example` is an optional GitHub Actions workflow: copy it to `.github/workflows/collect.yml` (needs a token with `workflow` scope) and add a `STATS_TOKEN` secret for cloud traffic collection.
