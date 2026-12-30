@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-30",
+  "collected_at": "2026-12-30T08:15:05Z",
+  "repos": {
+    "aurora-platform": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 32,
+      "clones_uniques_14d": 20,
+      "views_total": 0,
+      "clones_total": 32
+    },
+    "awesome-blood": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 1,
+      "views_uniques_14d": 1,
+      "clones_14d": 16,
+      "clones_uniques_14d": 9,
+      "views_total": 1,
+      "clones_total": 16
+    },
+    "bloodbank": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 19,
+      "views_uniques_14d": 9,
+      "clones_14d": 232,
+      "clones_uniques_14d": 114,
+      "views_total": 19,
+      "clones_total": 232
+    },
+    "fedora-aurora": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 85,
+      "clones_uniques_14d": 17,
+      "views_total": 0,
+      "clones_total": 85
+    },
+    "github-stats": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 28,
+      "clones_uniques_14d": 18,
+      "views_total": 0,
+      "clones_total": 28
+    },
+    "homebrew-tap": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 1,
+      "views_uniques_14d": 1,
+      "clones_14d": 12,
+      "clones_uniques_14d": 10,
+      "views_total": 1,
+      "clones_total": 12
+    },
+    "linux": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 11,
+      "clones_uniques_14d": 10,
+      "views_total": 0,
+      "clones_total": 11
+    },
+    "macscope": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 16,
+      "views_14d": 5,
+      "views_uniques_14d": 4,
+      "clones_14d": 35,
+      "clones_uniques_14d": 27,
+      "views_total": 5,
+      "clones_total": 35
+    },
+    "macscope-blood": {
+      "stars": 2,
+      "forks": 0,
+      "downloads_total": 9,
+      "views_14d": 5,
+      "views_uniques_14d": 5,
+      "clones_14d": 177,
+      "clones_uniques_14d": 83,
+      "views_total": 5,
+      "clones_total": 177
+    },
+    "mkb-global": {
+      "stars": 11,
+      "forks": 1,
+      "downloads_total": 288,
+      "views_14d": 217,
+      "views_uniques_14d": 68,
+      "clones_14d": 54,
+      "clones_uniques_14d": 43,
+      "views_total": 230,
+      "clones_total": 55
+    },
+    "omarchy": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 11,
+      "clones_uniques_14d": 9,
+      "views_total": 0,
+      "clones_total": 11
+    },
+    "omarchy-mac-installer": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 70,
+      "clones_uniques_14d": 35,
+      "views_total": 0,
+      "clones_total": 70
+    },
+    "omarchy-mac-pkgs": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 14,
+      "clones_uniques_14d": 13,
+      "views_total": 0,
+      "clones_total": 14
+    },
+    "omarchy-pkgs": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 9,
+      "clones_uniques_14d": 8,
+      "views_total": 0,
+      "clones_total": 9
+    },
+    "prism": {
+      "stars": 1,
+      "forks": 0,
+      "downloads_total": 27,
+      "views_14d": 11,
+      "views_uniques_14d": 3,
+      "clones_14d": 228,
+      "clones_uniques_14d": 81,
+      "views_total": 11,
+      "clones_total": 228
+    },
+    "speakersafetyd": {
+      "stars": 0,
+      "forks": 0,
+      "downloads_total": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 8,
+      "clones_uniques_14d": 7,
+      "views_total": 0,
+      "clones_total": 8
+    }
+  }
+}
