@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "collected_at": "2026-12-31T08:15:02Z",
+  "collected_at": "2026-12-31T10:48:47Z",
   "repos": {
     "aurora-platform": {
       "stars": 0,
@@ -104,7 +104,7 @@
     "mkb-global": {
       "stars": 11,
       "forks": 1,
-      "downloads_total": 289,
+      "downloads_total": 291,
       "views_14d": 251,
       "views_uniques_14d": 71,
       "clones_14d": 55,
@@ -159,7 +159,7 @@
     "prism": {
       "stars": 1,
       "forks": 1,
-      "downloads_total": 52,
+      "downloads_total": 53,
       "views_14d": 14,
       "views_uniques_14d": 6,
       "clones_14d": 472,

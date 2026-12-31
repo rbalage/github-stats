@@ -1,6 +1,6 @@
 # Public GitHub stats
 
-Usage snapshot for **rbalage**'s public repositories — updated **2026-12-31 08:15 UTC**.
+Usage snapshot for **rbalage**'s public repositories — updated **2026-12-31 10:48 UTC**.
 
 Collected from the GitHub REST API by [`collect.py`](collect.py) and refreshed daily.
 
@@ -8,14 +8,14 @@ Collected from the GitHub REST API by [`collect.py`](collect.py) and refreshed d
 
 | Repository | Stars | Forks | Downloads | Views (14d) | Visitors (14d) | Clones (14d) | Cloners (14d) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [mkb-global](https://github.com/rbalage/mkb-global) | 11 | 1 | 289 | 251 | 71 | 55 | 47 |
-| [prism](https://github.com/rbalage/prism) | 1 | 1 | 52 | 14 | 6 | 472 | 158 |
+| [mkb-global](https://github.com/rbalage/mkb-global) | 11 | 1 | 291 | 251 | 71 | 55 | 47 |
+| [prism](https://github.com/rbalage/prism) | 1 | 1 | 53 | 14 | 6 | 472 | 158 |
 | [macscope](https://github.com/rbalage/macscope) | 0 | 0 | 16 | 5 | 4 | 43 | 30 |
 | [macscope-blood](https://github.com/rbalage/macscope-blood) | 2 | 1 | 9 | 5 | 5 | 177 | 83 |
 | [bloodbank](https://github.com/rbalage/bloodbank) | 0 | 0 | — | 72 | 17 | 318 | 153 |
 | [homebrew-tap](https://github.com/rbalage/homebrew-tap) | 0 | 0 | — | 1 | 1 | 12 | 10 |
 | [github-stats](https://github.com/rbalage/github-stats) | 0 | 0 | — | 0 | 0 | 58 | 36 |
-| **Total** | **14** | **3** | **366** | **348** | | **1,135** | |
+| **Total** | **14** | **3** | **369** | **348** | | **1,135** | |
 
 ## Forks
 
