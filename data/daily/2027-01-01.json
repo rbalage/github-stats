@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "collected_at": "2027-01-01T08:15:05Z",
+  "collected_at": "2027-01-01T15:51:38Z",
   "repos": {
     "aurora-platform": {
       "stars": 0,
@@ -88,7 +88,7 @@
       "clones_14d": 43,
       "clones_uniques_14d": 30,
       "views_total": 5,
-      "clones_total": 43
+      "clones_total": 45
     },
     "macscope-blood": {
       "stars": 2,
@@ -96,15 +96,15 @@
       "downloads_total": 9,
       "views_14d": 6,
       "views_uniques_14d": 6,
-      "clones_14d": 200,
-      "clones_uniques_14d": 97,
+      "clones_14d": 228,
+      "clones_uniques_14d": 114,
       "views_total": 6,
-      "clones_total": 200
+      "clones_total": 228
     },
     "mkb-global": {
       "stars": 11,
       "forks": 1,
-      "downloads_total": 305,
+      "downloads_total": 313,
       "views_14d": 255,
       "views_uniques_14d": 73,
       "clones_14d": 62,
