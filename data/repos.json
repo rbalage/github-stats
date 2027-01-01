@@ -1,7 +1,7 @@
 {
   "owner": "rbalage",
-  "collected_at": "2026-12-31T14:39:45Z",
-  "traffic_updated_at": "2026-12-31",
+  "collected_at": "2027-01-01T08:15:05Z",
+  "traffic_updated_at": "2027-01-01",
   "repos": {
     "aurora-platform": {
       "name": "aurora-platform",
@@ -18,9 +18,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 32,
@@ -46,15 +46,15 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 1,
         "views_uniques_14d": 1,
-        "clones_14d": 39,
-        "clones_uniques_14d": 21,
+        "clones_14d": 42,
+        "clones_uniques_14d": 22,
         "views_total": 1,
-        "clones_total": 39,
+        "clones_total": 42,
         "referrers": [
           {
             "referrer": "github.com",
@@ -83,24 +83,24 @@
       "forks": 0,
       "open_issues": 0,
       "created_at": "2026-12-27T10:55:35Z",
-      "pushed_at": "2026-12-29T23:24:27Z",
+      "pushed_at": "2026-12-31T16:03:37Z",
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
-        "views_14d": 72,
-        "views_uniques_14d": 17,
-        "clones_14d": 318,
-        "clones_uniques_14d": 153,
-        "views_total": 72,
-        "clones_total": 318,
+        "updated_at": "2027-01-01T08:15:05Z",
+        "views_14d": 81,
+        "views_uniques_14d": 22,
+        "clones_14d": 390,
+        "clones_uniques_14d": 188,
+        "views_total": 81,
+        "clones_total": 390,
         "referrers": [
           {
             "referrer": "github.com",
-            "count": 3,
-            "uniques": 1
+            "count": 5,
+            "uniques": 2
           },
           {
             "referrer": "Google",
@@ -112,8 +112,8 @@
           {
             "path": "/rbalage/bloodbank",
             "title": "Overview",
-            "count": 19,
-            "uniques": 14
+            "count": 26,
+            "uniques": 19
           },
           {
             "path": "/rbalage/bloodbank/tree/main/previews",
@@ -122,16 +122,22 @@
             "uniques": 2
           },
           {
+            "path": "/rbalage/bloodbank/tree/main/files/film",
+            "title": "/tree/main/files/film",
+            "count": 5,
+            "uniques": 3
+          },
+          {
             "path": "/rbalage/bloodbank/blob/main/previews/film-orbital-decay.mp4",
             "title": "/blob/main/previews/film-orbital-decay.mp4",
             "count": 4,
             "uniques": 2
           },
           {
-            "path": "/rbalage/bloodbank/tree/main/files/film",
-            "title": "/tree/main/files/film",
-            "count": 4,
-            "uniques": 2
+            "path": "/rbalage/bloodbank/blob/main/files/film/bloodbank-showcase-720p.mp4",
+            "title": "/blob/main/files/film/bloodbank-showcase-720p.mp4",
+            "count": 3,
+            "uniques": 3
           },
           {
             "path": "/rbalage/bloodbank/tree/main/catalog",
@@ -144,12 +150,6 @@
             "title": "/tree/main/catalog/film",
             "count": 3,
             "uniques": 3
-          },
-          {
-            "path": "/rbalage/bloodbank/blob/main/files/film/bloodbank-showcase-720p.mp4",
-            "title": "/blob/main/files/film/bloodbank-showcase-720p.mp4",
-            "count": 2,
-            "uniques": 2
           },
           {
             "path": "/rbalage/bloodbank/blob/main/previews/film-prism-showcase.mp4",
@@ -187,9 +187,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 87,
@@ -211,19 +211,19 @@
       "forks": 0,
       "open_issues": 0,
       "created_at": "2026-12-29T13:31:57Z",
-      "pushed_at": "2026-12-31T10:49:23Z",
+      "pushed_at": "2026-12-31T14:40:23Z",
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
-        "clones_14d": 58,
-        "clones_uniques_14d": 36,
+        "clones_14d": 86,
+        "clones_uniques_14d": 49,
         "views_total": 0,
-        "clones_total": 58,
+        "clones_total": 86,
         "referrers": [],
         "paths": []
       }
@@ -243,30 +243,17 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
-        "views_14d": 1,
-        "views_uniques_14d": 1,
-        "clones_14d": 12,
-        "clones_uniques_14d": 10,
+        "updated_at": "2027-01-01T08:15:05Z",
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 10,
+        "clones_uniques_14d": 8,
         "views_total": 1,
         "clones_total": 12,
-        "referrers": [
-          {
-            "referrer": "github.com",
-            "count": 1,
-            "uniques": 1
-          }
-        ],
-        "paths": [
-          {
-            "path": "/rbalage/homebrew-tap",
-            "title": "Overview",
-            "count": 1,
-            "uniques": 1
-          }
-        ]
+        "referrers": [],
+        "paths": []
       }
     },
     "linux": {
@@ -284,9 +271,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 1,
         "views_uniques_14d": 1,
         "clones_14d": 11,
@@ -344,9 +331,9 @@
         }
       ],
       "downloads_total": 16,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 5,
         "views_uniques_14d": 4,
         "clones_14d": 43,
@@ -434,9 +421,9 @@
         }
       ],
       "downloads_total": 9,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 6,
         "views_uniques_14d": 6,
         "clones_14d": 200,
@@ -483,13 +470,13 @@
           "release": "v0.3.1",
           "name": "mkb-probe.elf",
           "size": 118768,
-          "downloads": 54
+          "downloads": 59
         },
         {
           "release": "v0.3.1",
           "name": "mkb.elf",
           "size": 397480,
-          "downloads": 119
+          "downloads": 125
         },
         {
           "release": "v0.3.1",
@@ -525,7 +512,7 @@
           "release": "v0.2.0",
           "name": "mkb-global-demo.mp4",
           "size": 19336925,
-          "downloads": 77
+          "downloads": 79
         },
         {
           "release": "v0.2.0",
@@ -546,16 +533,16 @@
           "downloads": 1
         }
       ],
-      "downloads_total": 292,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "downloads_total": 305,
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
-        "views_14d": 251,
-        "views_uniques_14d": 71,
-        "clones_14d": 55,
-        "clones_uniques_14d": 47,
-        "views_total": 275,
-        "clones_total": 62,
+        "updated_at": "2027-01-01T08:15:05Z",
+        "views_14d": 255,
+        "views_uniques_14d": 73,
+        "clones_14d": 62,
+        "clones_uniques_14d": 53,
+        "views_total": 291,
+        "clones_total": 69,
         "referrers": [
           {
             "referrer": "Google",
@@ -564,8 +551,8 @@
           },
           {
             "referrer": "reddit.com",
-            "count": 34,
-            "uniques": 20
+            "count": 37,
+            "uniques": 22
           },
           {
             "referrer": "github.com",
@@ -588,12 +575,12 @@
             "uniques": 2
           },
           {
-            "referrer": "Bing",
-            "count": 1,
-            "uniques": 1
+            "referrer": "chatgpt.com",
+            "count": 2,
+            "uniques": 2
           },
           {
-            "referrer": "chatgpt.com",
+            "referrer": "Bing",
             "count": 1,
             "uniques": 1
           },
@@ -612,14 +599,14 @@
           {
             "path": "/rbalage/mkb-global",
             "title": "Overview",
-            "count": 129,
-            "uniques": 53
+            "count": 133,
+            "uniques": 55
           },
           {
             "path": "/rbalage/mkb-global/releases/tag/v0.3.1",
             "title": "/releases/tag/v0.3.1",
-            "count": 62,
-            "uniques": 35
+            "count": 65,
+            "uniques": 36
           },
           {
             "path": "/rbalage/mkb-global/releases",
@@ -630,30 +617,24 @@
           {
             "path": "/rbalage/mkb-global/blob/main/docs/FIRST-RUN.md",
             "title": "/blob/main/docs/FIRST-RUN.md",
-            "count": 11,
-            "uniques": 7
-          },
-          {
-            "path": "/rbalage/mkb-global/issues",
-            "title": "/issues",
-            "count": 6,
-            "uniques": 4
+            "count": 9,
+            "uniques": 6
           },
           {
             "path": "/rbalage/mkb-global/tree/main",
             "title": "/tree/main",
+            "count": 6,
+            "uniques": 5
+          },
+          {
+            "path": "/rbalage/mkb-global/issues",
+            "title": "/issues",
             "count": 5,
-            "uniques": 4
+            "uniques": 3
           },
           {
             "path": "/rbalage/mkb-global/blob/main/docs/GTA6.md",
             "title": "/blob/main/docs/GTA6.md",
-            "count": 3,
-            "uniques": 3
-          },
-          {
-            "path": "/rbalage/mkb-global/issues/12",
-            "title": "/issues/12",
             "count": 3,
             "uniques": 3
           },
@@ -666,6 +647,12 @@
           {
             "path": "/rbalage/mkb-global/blob/main/docs/assets/dashboard.png",
             "title": "/blob/main/docs/assets/dashboard.png",
+            "count": 2,
+            "uniques": 2
+          },
+          {
+            "path": "/rbalage/mkb-global/issues/12",
+            "title": "/issues/12",
             "count": 2,
             "uniques": 2
           }
@@ -687,9 +674,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 11,
@@ -715,15 +702,15 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
-        "clones_14d": 76,
-        "clones_uniques_14d": 37,
+        "clones_14d": 89,
+        "clones_uniques_14d": 44,
         "views_total": 0,
-        "clones_total": 76,
+        "clones_total": 89,
         "referrers": [],
         "paths": []
       }
@@ -743,15 +730,15 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
-        "clones_14d": 25,
-        "clones_uniques_14d": 20,
+        "clones_14d": 37,
+        "clones_uniques_14d": 25,
         "views_total": 0,
-        "clones_total": 25,
+        "clones_total": 37,
         "referrers": [],
         "paths": []
       }
@@ -771,9 +758,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 9,
@@ -791,18 +778,54 @@
       "has_pages": true,
       "homepage": "https://rbalage.github.io/prism/",
       "description": "Prism \u2014 a Liquid Glass macOS menu-bar system monitor written in Blood and AppKit",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "created_at": "2026-12-29T11:49:58Z",
-      "pushed_at": "2026-12-31T07:11:24Z",
+      "pushed_at": "2026-12-31T16:28:47Z",
       "releases": 15,
       "assets": [
         {
           "release": "v1.7.4",
           "name": "Prism-1.7.4.zip",
           "size": 1943399,
-          "downloads": 3
+          "downloads": 5
+        },
+        {
+          "release": "v1.7.4",
+          "name": "Prism-film-60s-1080p60.mp4",
+          "size": 54603599,
+          "downloads": 0
+        },
+        {
+          "release": "v1.7.4",
+          "name": "Prism-film-60s-720p.mp4",
+          "size": 6811273,
+          "downloads": 1
+        },
+        {
+          "release": "v1.7.4",
+          "name": "Prism-film-60s-vector-1080p60.mp4",
+          "size": 49724002,
+          "downloads": 0
+        },
+        {
+          "release": "v1.7.4",
+          "name": "Prism-film-60s-vector-720p.mp4",
+          "size": 6171069,
+          "downloads": 1
+        },
+        {
+          "release": "v1.7.4",
+          "name": "Prism-film-poster-vector.jpg",
+          "size": 79011,
+          "downloads": 0
+        },
+        {
+          "release": "v1.7.4",
+          "name": "Prism-film-poster.jpg",
+          "size": 79011,
+          "downloads": 1
         },
         {
           "release": "v1.7.3",
@@ -826,7 +849,7 @@
           "release": "v1.7.0",
           "name": "Prism-1.7.0.zip",
           "size": 1908960,
-          "downloads": 3
+          "downloads": 4
         },
         {
           "release": "v1.6.0",
@@ -889,24 +912,24 @@
           "downloads": 6
         }
       ],
-      "downloads_total": 53,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "downloads_total": 59,
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
-        "views_14d": 14,
-        "views_uniques_14d": 6,
-        "clones_14d": 472,
-        "clones_uniques_14d": 158,
-        "views_total": 14,
-        "clones_total": 472,
+        "updated_at": "2027-01-01T08:15:05Z",
+        "views_14d": 15,
+        "views_uniques_14d": 7,
+        "clones_14d": 609,
+        "clones_uniques_14d": 199,
+        "views_total": 15,
+        "clones_total": 609,
         "referrers": [
           {
-            "referrer": "bloodpkg.org",
-            "count": 1,
-            "uniques": 1
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 2
           },
           {
-            "referrer": "github.com",
+            "referrer": "bloodpkg.org",
             "count": 1,
             "uniques": 1
           }
@@ -915,8 +938,8 @@
           {
             "path": "/rbalage/prism",
             "title": "Overview",
-            "count": 6,
-            "uniques": 3
+            "count": 7,
+            "uniques": 4
           },
           {
             "path": "/rbalage/prism/pulls",
@@ -960,9 +983,9 @@
       "releases": 0,
       "assets": [],
       "downloads_total": 0,
-      "collected_at": "2026-12-31T14:39:45Z",
+      "collected_at": "2027-01-01T08:15:05Z",
       "traffic": {
-        "updated_at": "2026-12-31T14:39:45Z",
+        "updated_at": "2027-01-01T08:15:05Z",
         "views_14d": 0,
         "views_uniques_14d": 0,
         "clones_14d": 8,

@@ -1,6 +1,6 @@
 # Public GitHub stats
 
-Usage snapshot for **rbalage**'s public repositories — updated **2026-12-31 14:39 UTC**.
+Usage snapshot for **rbalage**'s public repositories — updated **2027-01-01 08:15 UTC**.
 
 Collected from the GitHub REST API by [`collect.py`](collect.py) and refreshed daily.
 
@@ -8,24 +8,24 @@ Collected from the GitHub REST API by [`collect.py`](collect.py) and refreshed d
 
 | Repository | Stars | Forks | Downloads | Views (14d) | Visitors (14d) | Clones (14d) | Cloners (14d) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [mkb-global](https://github.com/rbalage/mkb-global) | 11 | 1 | 292 | 251 | 71 | 55 | 47 |
-| [prism](https://github.com/rbalage/prism) | 1 | 0 | 53 | 14 | 6 | 472 | 158 |
+| [mkb-global](https://github.com/rbalage/mkb-global) | 11 | 1 | 305 | 255 | 73 | 62 | 53 |
+| [prism](https://github.com/rbalage/prism) | 2 | 0 | 59 | 15 | 7 | 609 | 199 |
 | [macscope](https://github.com/rbalage/macscope) | 0 | 0 | 16 | 5 | 4 | 43 | 30 |
 | [macscope-blood](https://github.com/rbalage/macscope-blood) | 2 | 0 | 9 | 6 | 6 | 200 | 97 |
-| [bloodbank](https://github.com/rbalage/bloodbank) | 0 | 0 | — | 72 | 17 | 318 | 153 |
-| [homebrew-tap](https://github.com/rbalage/homebrew-tap) | 0 | 0 | — | 1 | 1 | 12 | 10 |
-| [github-stats](https://github.com/rbalage/github-stats) | 0 | 0 | — | 0 | 0 | 58 | 36 |
-| **Total** | **14** | **1** | **370** | **349** | | **1,158** | |
+| [bloodbank](https://github.com/rbalage/bloodbank) | 0 | 0 | — | 81 | 22 | 390 | 188 |
+| [github-stats](https://github.com/rbalage/github-stats) | 0 | 0 | — | 0 | 0 | 86 | 49 |
+| [homebrew-tap](https://github.com/rbalage/homebrew-tap) | 0 | 0 | — | 0 | 0 | 10 | 8 |
+| **Total** | **15** | **1** | **389** | **362** | | **1,400** | |
 
 ## Forks
 
 | Repository | Views (14d) | Visitors (14d) | Clones (14d) | Cloners (14d) |
 | --- | ---: | ---: | ---: | ---: |
+| [omarchy-mac-installer](https://github.com/rbalage/omarchy-mac-installer) | 0 | 0 | 89 | 44 |
 | [fedora-aurora](https://github.com/rbalage/fedora-aurora) | 0 | 0 | 87 | 19 |
-| [omarchy-mac-installer](https://github.com/rbalage/omarchy-mac-installer) | 0 | 0 | 76 | 37 |
-| [awesome-blood](https://github.com/rbalage/awesome-blood) | 1 | 1 | 39 | 21 |
+| [awesome-blood](https://github.com/rbalage/awesome-blood) | 1 | 1 | 42 | 22 |
+| [omarchy-mac-pkgs](https://github.com/rbalage/omarchy-mac-pkgs) | 0 | 0 | 37 | 25 |
 | [aurora-platform](https://github.com/rbalage/aurora-platform) | 0 | 0 | 32 | 20 |
-| [omarchy-mac-pkgs](https://github.com/rbalage/omarchy-mac-pkgs) | 0 | 0 | 25 | 20 |
 | [linux](https://github.com/rbalage/linux) | 1 | 1 | 11 | 10 |
 | [omarchy](https://github.com/rbalage/omarchy) | 0 | 0 | 11 | 9 |
 | [omarchy-pkgs](https://github.com/rbalage/omarchy-pkgs) | 0 | 0 | 9 | 8 |
@@ -36,14 +36,14 @@ Collected from the GitHub REST API by [`collect.py`](collect.py) and refreshed d
 | Referrer | Visits |
 | --- | ---: |
 | Google | 63 |
-| reddit.com | 34 |
-| github.com | 18 |
+| reddit.com | 37 |
+| github.com | 20 |
 | com.reddit.frontpage | 6 |
 | search.brave.com | 5 |
 | yandex.ru | 4 |
+| chatgpt.com | 2 |
 | Bing | 1 |
 | bloodpkg.org | 1 |
-| chatgpt.com | 1 |
 | org.telegram.messenger | 1 |
 
 ## Notes
