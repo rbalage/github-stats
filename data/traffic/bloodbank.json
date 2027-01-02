@@ -101,6 +101,12 @@
       "view_uniques": 5,
       "clones": 72,
       "clone_uniques": 41
+    },
+    "2027-01-01": {
+      "views": 7,
+      "view_uniques": 5,
+      "clones": 34,
+      "clone_uniques": 27
     }
   }
 }
