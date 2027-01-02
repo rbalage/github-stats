@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "collected_at": "2027-01-02T08:15:05Z",
+  "collected_at": "2027-01-02T14:28:19Z",
   "repos": {
     "aurora-platform": {
       "stars": 0,
@@ -104,7 +104,7 @@
     "mkb-global": {
       "stars": 11,
       "forks": 1,
-      "downloads_total": 326,
+      "downloads_total": 330,
       "views_14d": 286,
       "views_uniques_14d": 81,
       "clones_14d": 62,
@@ -159,13 +159,13 @@
     "prism": {
       "stars": 2,
       "forks": 0,
-      "downloads_total": 75,
-      "views_14d": 15,
-      "views_uniques_14d": 7,
-      "clones_14d": 609,
-      "clones_uniques_14d": 199,
-      "views_total": 15,
-      "clones_total": 609
+      "downloads_total": 84,
+      "views_14d": 16,
+      "views_uniques_14d": 8,
+      "clones_14d": 679,
+      "clones_uniques_14d": 219,
+      "views_total": 16,
+      "clones_total": 679
     },
     "speakersafetyd": {
       "stars": 0,
